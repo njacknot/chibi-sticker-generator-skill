@@ -6,12 +6,12 @@ import json
 import sys
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate chibi mascot stickers using Hebine API")
+    parser = argparse.ArgumentParser(description="Generate chibi mascot stickers using OpenAI API")
     parser.add_argument("--animal", type=str, default="blue whale", help="The animal for the mascot (e.g. cat, dog, blue whale)")
     parser.add_argument("--features", type=str, default="tiny fins, blue and light blue gradient skin, white belly", help="Specific features of the animal")
     parser.add_argument("--expression", type=str, default="pink blush", help="Expression or emotion")
     parser.add_argument("--output", type=str, default="output.png", help="Output file path")
-    parser.add_argument("--model", type=str, default="dall-e-3", help="Model to use (default: dall-e-3, for Hebine use gpt-image-2)")
+    parser.add_argument("--model", type=str, default="gpt-image-2", help="Model to use (default: gpt-image-2)")
     parser.add_argument("--raw-prompt", type=str, default="", help="If provided, completely overrides the built-in template with this exact string")
     
     args = parser.parse_args()

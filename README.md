@@ -1,6 +1,6 @@
 # Chibi Mascot Sticker Generator
 
-A Python script to generate adorable 3D anthropomorphic chibi mascot stickers using the OpenAI API (or compatible APIs like Hebine). The prompts are carefully tuned to produce a "plush toy texture, kawaii style, transparent background sticker" aesthetic, perfect for custom emojis and icons.
+A Python script to generate adorable 3D anthropomorphic chibi mascot stickers using the OpenAI API. The prompts are carefully tuned to produce a "plush toy texture, kawaii style, transparent background sticker" aesthetic, perfect for custom emojis and icons.
 
 ## Examples: Shiba Inu
 
@@ -22,12 +22,6 @@ Before using the script, configure your API key as an environment variable to av
 export OPENAI_API_KEY="your_api_key_here"
 # Optional: Override the default API URL (defaults to https://api.openai.com/v1)
 export OPENAI_BASE_URL="https://api.openai.com/v1"
-```
-
-If you are using the Hebine API, set them like this:
-```bash
-export OPENAI_API_KEY="your_hebine_key"
-export OPENAI_BASE_URL="https://ai.hebine.com/v1"
 ```
 
 ## Usage
@@ -59,7 +53,7 @@ python3 scripts/generate_chibi.py \
 - `--features`: The physical features of the animal (default: `tiny fins, blue and light blue gradient skin, white belly`)
 - `--expression`: The facial expression or emotion (default: `pink blush`)
 - `--output`: The path to save the generated image (default: `output.png`)
-- `--model`: The model to use (default: `dall-e-3`, for Hebine use `gpt-image-2`)
+- `--model`: The model to use (default: `gpt-image-2`)
 
 ## Expressions Cheat Sheet
 
